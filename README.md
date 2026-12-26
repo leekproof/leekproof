@@ -1,20 +1,10 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&pause=1000&color=16e16e&width=435&lines=Just+a+developer)](https://git.io/typing-svg)
 
+# hello
 
-##
+I'm a 14 year old developer from India, dabbling in everything I can.
+Want to learn it all, and make it all aswell.
 
-hello
-
-I use Fedora 43, and Gnome 49.2 (whatever the latest is for both basically if this is outdated)
-
-i am very cool :cool: 😎 Instead of using Obsidian like EVERYONE ELSE ive made my own webapp! ([link here](https://cairn.vncl.xyz) OH ALSO IVE MADE A GTK APP [here](https://github.com/sudoFahh/nimble-gtk))
-
-uhh yea normal shiz like VSCode, Arduino IDE, Godot sometimes when i get some stuff and also use Alacritty with tmux instead of the Gnome Terminal [alacritty](https://alacritty.org/) and Helium for browser (it is actually so good)
-
-Svelte is amazing (only js fw im using, next.js is too hard to learn smh)
-
-
-##
-
+;)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=beigestack&color=blueviolet)
