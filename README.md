@@ -7,4 +7,5 @@ Want to learn it all, and make it all aswell.
 
 ;)
 
-![Profile Views](https://komarev.com/ghpvc/?username=beigestack&color=blueviolet)
+![Profile Views](https://komarev.com/ghpvc/?username=leekproof&color=blueviolet)
+[![Manik's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=leekrpof)](https://github.com/pranesh-2005/github-readme-stats-fast)
