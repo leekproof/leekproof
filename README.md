@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&pause=1000&color=808080&width=435&lines=Use+Linux+its+BETTER)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&pause=1000&color=16e16e&width=435&lines=Just+a+developer)](https://git.io/typing-svg)
 
 
 ##
