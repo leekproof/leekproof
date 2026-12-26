@@ -10,7 +10,4 @@ Want to learn it all, and make it all aswell.
 ![Profile Views](https://komarev.com/ghpvc/?username=beigestack&color=blueviolet)
 
 
-[![Manik's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=leekproof)](https://github.com/pranesh-2005/github-readme-stats-fast)
-
-
-![Manik's Contribution Graph](https://github-contribution-graph.ez4o.com/?username=leekproof)
+[![Manik's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=leekproof&theme=tokyonight)](https://github.com/pranesh-2005/github-readme-stats-fast)
