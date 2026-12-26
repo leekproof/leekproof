@@ -11,3 +11,6 @@ Want to learn it all, and make it all aswell.
 
 
 [![Manik's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=leekproof&theme=tokyonight)](https://github.com/pranesh-2005/github-readme-stats-fast)
+
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=leekproof&theme=tokyonight)](https://git.io/streak-stats)
