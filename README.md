@@ -8,4 +8,6 @@ Want to learn it all, and make it all aswell.
 ;)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=leekproof&color=blueviolet)
-[![Manik's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=leekrpof)](https://github.com/pranesh-2005/github-readme-stats-fast)
+
+
+[![Manik's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=leekproof)](https://github.com/pranesh-2005/github-readme-stats-fast)
